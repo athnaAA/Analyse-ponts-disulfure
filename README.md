@@ -1,5 +1,7 @@
 # Analyse des ponts disulfures dans les structures PDB
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/athnaAA/Analyse-ponts-disulfure/blob/main/projet.ipynb)
+
 Outil Python et notebook interactif pour étudier les ponts disulfures de protéines enregistrées dans la PDB (*Protein Data Bank*).
 
 À partir d'un identifiant PDB, d'un nom de molécule ou d'un fichier `.pdb` local, le programme récupère la structure, lit sa fiche d'identité, extrait les ponts disulfures, recalcule les distances entre atomes de soufre (SG–SG) et affiche une vue 3D. Il permet aussi de comparer plusieurs toxines entre elles.
@@ -16,6 +18,10 @@ Outil Python et notebook interactif pour étudier les ponts disulfures de proté
 
 ## Utilisation
 
+### Google Colab
+
+Cliquez sur le badge **Open in Colab** en haut de cette page, puis exécutez toutes les cellules dans l'ordre. Le notebook télécharge automatiquement `projet.py` et `liste_pdb.txt` depuis ce dépôt.
+
 ### Jupyter (en local)
 
 ```bash
@@ -31,10 +37,6 @@ Exécutez toutes les cellules dans l'ordre, puis utilisez les panneaux :
 2. **Analyse comparative** : ajoutez des identifiants, lancez l'analyse et consultez le tableau, le fichier CSV et le graphique.
 
 Le code des cellules est masqué par défaut pour garder une interface lisible. Pour l'afficher : menu *View ▸ Show Hidden Inputs* (JupyterLab / Jupyter Notebook 7) ou flèche du formulaire (Google Colab).
-
-### Google Colab
-
-Le notebook a besoin de `projet.py` et `liste_pdb.txt` dans le même dossier. Ouvrez le notebook après avoir cloné le dépôt, ou téléchargez ces fichiers dans l'environnement Colab.
 
 ## Fichiers du dépôt
 
