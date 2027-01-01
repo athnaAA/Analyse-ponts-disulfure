@@ -1,0 +1,9 @@
+# Fichiers générés par le notebook
+__pycache__/
+*.pdb
+resultats.csv
+
+# Fichiers locaux à ne pas publier (contiennent les noms des auteurs)
+projet_original.py
+.cloud-attachments/
+.freebuff/

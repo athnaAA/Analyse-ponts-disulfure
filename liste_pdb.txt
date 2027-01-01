@@ -1,0 +1,18 @@
+# Liste des structures PDB pour l'analyse comparative (une par ligne).
+# Toxines variées : conotoxines, toxine d'anémone, toxines de scorpion, d'araignée,
+# de serpent (cardiotoxine, fasciculine, phospholipase A2, myotoxine), neurotoxine
+# botulique, thionine et défensine.
+1MII
+1FU3
+1F3K
+1ANS
+1VIB
+1VTX
+2SN3
+2CRT
+1FAS
+1FE5
+6B84
+1BHP
+1DFN
+3BTA
